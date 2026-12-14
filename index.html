@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- Every web page starts with this line. It tells the browser "this is modern HTML". -->
+<html lang="en">
+
+<!-- The <head> holds information ABOUT the page. Nothing here shows up on the page itself. -->
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page look right on phones. Always include it. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Max Aubin | Web Designer</title>
+  <!-- This links your stylesheet, where all the colors and layout live. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- The <body> is everything visitors actually see. -->
+<body>
+
+  <!-- HEADER: your name and the menu at the top -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Max Aubin</a>
+      <nav>
+        <!-- href="#about" jumps to the element with id="about" further down the page -->
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: the big intro section people see first -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Max Aubin</h1>
+      <p class="tagline">I build simple, fast websites for small businesses.</p>
+      <a href="#contact" class="button">Get in touch</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2>About me</h2>
+      <p>
+        Write two or three sentences about yourself here: what you do, what you
+        care about, and what kind of work you're looking for.
+      </p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE: copy a whole <article> block to add another job -->
+  <section id="experience" class="alt">
+    <div class="container">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div class="job-top">
+          <h3>Job Title, Company Name</h3>
+          <span class="dates">2024 – Present</span>
+        </div>
+        <ul>
+          <li>Something you did and the result it had.</li>
+          <li>Another accomplishment you're proud of.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-top">
+          <h3>Previous Job, Another Company</h3>
+          <span class="dates">2021 – 2024</span>
+        </div>
+        <ul>
+          <li>What you were responsible for.</li>
+          <li>A skill you built there.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS: each <li> becomes a little "tag" thanks to the CSS -->
+  <section id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Customer service</li>
+        <li>Project management</li>
+        <li>Add your own</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Want a website for your business? Let's talk.</p>
+      <!-- "mailto:" opens the visitor's email app -->
+      <a href="mailto:you@example.com" class="button">you@example.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Max Aubin</p>
+    </div>
+  </footer>
+
+</body>
+</html>

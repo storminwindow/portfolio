@@ -1,0 +1,198 @@
+/* ============================================================
+   style.css controls how everything LOOKS.
+   Pattern: selector { property: value; }
+   ============================================================ */
+
+/* Variables: change a color here and it updates everywhere. */
+:root {
+  --accent: #2f6fed;      /* buttons and links */
+  --text: #1d1f23;        /* main text */
+  --muted: #5b6270;       /* softer gray text */
+  --bg: #ffffff;          /* page background */
+  --bg-alt: #f4f6fa;      /* background of every other section */
+}
+
+/* Makes sizing predictable. Almost every site starts with this. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Makes the menu links scroll smoothly instead of jumping */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+/* .container keeps content from stretching too wide on big screens */
+.container {
+  max-width: 800px;
+  margin: 0 auto;        /* "auto" on left and right centers it */
+  padding: 0 20px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;      /* stays at the top while you scroll */
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #e5e8ee;
+}
+
+/* Flexbox lines things up in a row */
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.logo {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 20px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+/* :hover applies when the mouse is over the link */
+nav a:hover {
+  color: var(--accent);
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 64px 0;
+}
+
+/* Sections with class="alt" get a light gray background */
+section.alt {
+  background: var(--bg-alt);
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 16px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 120px 0 100px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+/* ---------- Button ---------- */
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+/* ---------- Experience ---------- */
+.job {
+  background: var(--bg);
+  border: 1px solid #e5e8ee;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+
+.job-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;       /* lets the date drop to a new line on small screens */
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.job h3 {
+  font-size: 1.1rem;
+}
+
+.dates {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.job ul {
+  padding-left: 20px;
+}
+
+/* ---------- Skills tags ---------- */
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags li {
+  background: var(--bg-alt);
+  border: 1px solid #e5e8ee;
+  padding: 6px 14px;
+  border-radius: 999px;  /* fully rounded "pill" shape */
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 24px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ---------- Phones ----------
+   Rules inside this block only apply on screens narrower than 600px. */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.25rem;
+  }
+  nav a {
+    margin-left: 12px;
+    font-size: 0.9rem;
+  }
+  .logo {
+    display: none;       /* hide the name in the header to make room for the menu */
+  }
+}
