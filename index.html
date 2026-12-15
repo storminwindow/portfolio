@@ -34,9 +34,7 @@
 
   <!-- HERO: the big intro section people see first -->
   <section class="hero">
-    <!-- "hero-inner" puts the text and the photo side by side -->
-    <div class="container hero-inner">
-      <div class="hero-text">
+    <div class="container">
       <p class="eyebrow">Surveyor</p>
       <h1>Max Aubin</h1>
       <p class="tagline">
@@ -50,9 +48,6 @@
         <li><strong>REPL</strong> drone pilot licence</li>
       </ul>
       <a href="#contact" class="button">Get in touch</a>
-      </div>
-      <!-- alt="..." describes the image for screen readers and if it fails to load -->
-      <img src="images/headshot.jpg" alt="Photo of Max Aubin" class="headshot">
     </div>
   </section>
 
@@ -60,15 +55,22 @@
   <section id="about">
     <div class="container">
       <h2>About me</h2>
-      <p>
-        I'm a qualified surveyor with a Diploma in Surveying from North Metropolitan
-        TAFE in East Perth and 4.5 years of experience across both mine surveying
-        and engineering surveying.
-      </p>
-      <p>
-        I have strong skills in the field, can complete work independently to a high
-        standard, communicate effectively with clients, and process data back in the office.
-      </p>
+      <!-- "about-inner" puts the photo and the text side by side -->
+      <div class="about-inner">
+        <!-- alt="..." describes the image for screen readers and if it fails to load -->
+        <img src="images/headshot.jpg" alt="Photo of Max Aubin" class="headshot">
+        <div>
+          <p>
+            I'm a qualified surveyor with a Diploma in Surveying from North Metropolitan
+            TAFE in East Perth and 4.5 years of experience across both mine surveying
+            and engineering surveying.
+          </p>
+          <p>
+            I have strong skills in the field, can complete work independently to a high
+            standard, communicate effectively with clients, and process data back in the office.
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -79,8 +81,23 @@
 
       <article class="job">
         <div class="job-top">
+          <h3>Mine Surveyor, South Walker Creek Coal Mine</h3>
+          <span class="dates">Nov 2026 – Present</span>
+        </div>
+        <p class="place">Bowen Basin, QLD</p>
+        <ul>
+          <li>Collect and process rise and run data.</li>
+          <li>Process UAV scan data and build accurate surfaces from it.</li>
+          <li>Calibrate machine guidance on diggers, dozers and drills.</li>
+          <li>Carry out GPS set-out across day-to-day mining operations.</li>
+          <li>Complete end-of-month volume calculations.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-top">
           <h3>Surveyor, Element Geospatial</h3>
-          <span class="dates">2026 – Present</span>
+          <span class="dates">2026</span>
         </div>
         <p class="place">Kalgoorlie, WA</p>
         <ul>
