@@ -7,7 +7,9 @@
   <meta charset="UTF-8">
   <!-- This line makes the page look right on phones. Always include it. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Max Aubin | Web Designer</title>
+  <title>Max Aubin | Surveyor</title>
+  <!-- The description is what Google shows under your link in search results. -->
+  <meta name="description" content="Max Aubin, qualified surveyor with 4.5 years of experience in mine and engineering surveying.">
   <!-- This links your stylesheet, where all the colors and layout live. -->
   <link rel="stylesheet" href="style.css">
 </head>
@@ -23,7 +25,8 @@
         <!-- href="#about" jumps to the element with id="about" further down the page -->
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
+        <a href="#equipment">Equipment</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -32,9 +35,18 @@
   <!-- HERO: the big intro section people see first -->
   <section class="hero">
     <div class="container">
-      <p class="eyebrow">Hi, I'm</p>
+      <p class="eyebrow">Surveyor</p>
       <h1>Max Aubin</h1>
-      <p class="tagline">I build simple, fast websites for small businesses.</p>
+      <p class="tagline">
+        Mine and engineering surveying, from pit set-out and drone work
+        to control networks on multistorey builds.
+      </p>
+      <!-- Quick facts: a little row of highlights -->
+      <ul class="facts">
+        <li><strong>4.5 years</strong> in surveying</li>
+        <li><strong>Diploma</strong> in Surveying &amp; Spatial Services</li>
+        <li><strong>REPL</strong> drone pilot licence</li>
+      </ul>
       <a href="#contact" class="button">Get in touch</a>
     </div>
   </section>
@@ -44,8 +56,13 @@
     <div class="container">
       <h2>About me</h2>
       <p>
-        Write two or three sentences about yourself here: what you do, what you
-        care about, and what kind of work you're looking for.
+        I'm a qualified surveyor with a Diploma in Surveying from North Metropolitan
+        TAFE in East Perth and 4.5 years of experience across both mine surveying
+        and engineering surveying.
+      </p>
+      <p>
+        I have strong skills in the field, can complete work independently to a high
+        standard, communicate effectively with clients, and process data back in the office.
       </p>
     </div>
   </section>
@@ -57,49 +74,148 @@
 
       <article class="job">
         <div class="job-top">
-          <h3>Job Title, Company Name</h3>
-          <span class="dates">2024 – Present</span>
+          <h3>Surveyor, Element Geospatial</h3>
+          <span class="dates">2026 – Present</span>
         </div>
+        <p class="place">Kalgoorlie, WA</p>
         <ul>
-          <li>Something you did and the result it had.</li>
-          <li>Another accomplishment you're proud of.</li>
+          <li>Surveying across daily mining operations for leading mining companies including
+            Beacon Minerals, Evolution, Northern Star and Norton Gold Fields.</li>
+          <li>Pit batter, blast zone and pit design set-out using the Trimble R12.</li>
+          <li>Drill pattern processing and volume calculations in Deswik.</li>
+          <li>Mill scanning and set-out using the Trimble SX12.</li>
+          <li>Gained my REPL licence and hands-on experience flying drones, including the DJI Mavic 3.</li>
         </ul>
       </article>
 
       <article class="job">
         <div class="job-top">
-          <h3>Previous Job, Another Company</h3>
-          <span class="dates">2021 – 2024</span>
+          <h3>Surveyor, Bennett &amp; Bennett</h3>
+          <span class="dates">2025 – 2026</span>
         </div>
+        <p class="place">Gold Coast, QLD</p>
         <ul>
-          <li>What you were responsible for.</li>
-          <li>A skill you built there.</li>
+          <li>Worked for Tier 1 construction companies such as Multiplex and Hutchinson Builders.</li>
+          <li>Projects included the Star Casino residential tower and the Southport Manatray Residence.</li>
+          <li>Established and maintained control networks and carried out structural set-out
+            of multistorey buildings using a Leica total station and 12d Field.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-top">
+          <h3>Surveyor, McCallum Surveys</h3>
+          <span class="dates">2022 – 2025</span>
+        </div>
+        <p class="place">Perth, WA</p>
+        <ul>
+          <li>Progressed from survey assistant to full-time surveyor.</li>
+          <li>Worked on a wide range of projects, from local subdivisions such as Claravale
+            to the Mitchell Freeway extension and the Perth Airport multistorey car park.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-top">
+          <h3>Survey Assistant, Survey Group</h3>
+          <span class="dates">2023</span>
+        </div>
+        <p class="place">Port Hedland, WA</p>
+        <ul>
+          <li>Assisted surveyors on FMG's Solomon project.</li>
+          <li>Pegged out LUC and heritage boundaries and helped set up control networks.</li>
         </ul>
       </article>
     </div>
   </section>
 
-  <!-- SKILLS: each <li> becomes a little "tag" thanks to the CSS -->
-  <section id="skills">
+  <!-- EQUIPMENT: grouped lists. Each <li> becomes a little "tag" thanks to the CSS -->
+  <section id="equipment">
     <div class="container">
-      <h2>Skills</h2>
-      <ul class="tags">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Customer service</li>
-        <li>Project management</li>
-        <li>Add your own</li>
+      <h2>Equipment &amp; software</h2>
+
+      <div class="tag-groups">
+        <div>
+          <h3>GNSS &amp; total stations</h3>
+          <ul class="tags">
+            <li>Trimble R12i, R12, R8</li>
+            <li>Trimble SX12, SX9</li>
+            <li>Leica TS16</li>
+            <li>Leica Captivate</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Laser scanning</h3>
+          <ul class="tags">
+            <li>Trimble X7</li>
+            <li>Leica ScanStation</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Drones</h3>
+          <ul class="tags">
+            <li>DJI Mavic</li>
+            <li>DJI Matrice</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Software</h3>
+          <ul class="tags">
+            <li>Trimble Business Center</li>
+            <li>12d</li>
+            <li>Deswik</li>
+            <li>Surpac</li>
+            <li>BricsCAD</li>
+            <li>Global Mapper</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="alt">
+    <div class="container">
+      <h2>Education &amp; licences</h2>
+      <ul class="edu">
+        <li>
+          <strong>Diploma of Surveying &amp; Spatial Services</strong>
+          <span>North Metropolitan TAFE, Perth, WA</span>
+        </li>
+        <li>
+          <strong>REPL Remote Pilot Licence (multirotor up to 25 kg)</strong>
+          <span>Aviassist, Perth, WA</span>
+        </li>
+        <li>
+          <strong>12d Model Fundamentals Training</strong>
+          <span>Civil and Surveying Institute</span>
+        </li>
+        <li>
+          <strong>Bachelor of Science, Health Promotion</strong>
+          <span>Curtin University, Perth, WA</span>
+        </li>
+        <li>
+          <strong>International Exchange, Public Health</strong>
+          <span>Tulane University, New Orleans, USA</span>
+        </li>
       </ul>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="alt">
+  <!-- CONTACT: placeholders for now. Swap the xxxx's for real details when you're ready. -->
+  <section id="contact">
     <div class="container">
       <h2>Contact</h2>
-      <p>Want a website for your business? Let's talk.</p>
-      <!-- "mailto:" opens the visitor's email app -->
-      <a href="mailto:you@example.com" class="button">you@example.com</a>
+      <p>Interested in working together? Get in touch.</p>
+      <ul class="contact-list">
+        <li><span class="label">Phone</span> +61 4XX XXX XXX</li>
+        <li><span class="label">Email</span> xxxx@xxxx.com</li>
+        <li><span class="label">Location</span> City, State</li>
+      </ul>
+      <p class="note">References available on request.</p>
     </div>
   </section>
 

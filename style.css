@@ -5,11 +5,12 @@
 
 /* Variables: change a color here and it updates everywhere. */
 :root {
-  --accent: #2f6fed;      /* buttons and links */
+  --accent: #6e6a1f;      /* buttons and links: olive, to match your resume */
+  --accent-soft: #c9c48a; /* lighter olive for small highlights */
   --text: #1d1f23;        /* main text */
   --muted: #5b6270;       /* softer gray text */
   --bg: #ffffff;          /* page background */
-  --bg-alt: #f4f6fa;      /* background of every other section */
+  --bg-alt: #f6f5ee;      /* background of every other section: warm off-white */
 }
 
 /* Makes sizing predictable. Almost every site starts with this. */
@@ -174,6 +175,92 @@ p {
   border-radius: 999px;  /* fully rounded "pill" shape */
 }
 
+/* ---------- Quick facts in the hero ---------- */
+.facts {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 32px;
+  color: var(--muted);
+}
+
+.facts li {
+  border-left: 3px solid var(--accent-soft);
+  padding-left: 10px;
+}
+
+.facts strong {
+  color: var(--text);
+}
+
+/* Small gray line under each job title, for the location */
+.place {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: -6px;
+}
+
+/* ---------- Equipment groups ----------
+   CSS Grid makes columns. "auto-fit" fits as many 340px columns as there's room for. */
+.tag-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 28px;
+}
+
+.tag-groups h3 {
+  font-size: 1rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* ---------- Education ---------- */
+.edu {
+  list-style: none;
+}
+
+.edu li {
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e3d6;
+}
+
+.edu li:last-child {
+  border-bottom: none;
+}
+
+/* "display: block" puts the <strong> and <span> on separate lines */
+.edu strong,
+.edu span {
+  display: block;
+}
+
+.edu span {
+  color: var(--muted);
+}
+
+/* ---------- Contact ---------- */
+.contact-list {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.contact-list li {
+  padding: 6px 0;
+}
+
+.contact-list .label {
+  display: inline-block;
+  width: 90px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.note {
+  color: var(--muted);
+  font-style: italic;
+}
+
 /* ---------- Footer ---------- */
 footer {
   padding: 24px 0;
@@ -194,5 +281,14 @@ footer {
   }
   .logo {
     display: none;       /* hide the name in the header to make room for the menu */
+  }
+  .site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+  .tag-groups {
+    grid-template-columns: 1fr;   /* one column on phones */
   }
 }
