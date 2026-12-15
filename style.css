@@ -218,6 +218,30 @@ p {
   margin-top: -6px;
 }
 
+/* ---------- Recent work pictures ---------- */
+.work-item {
+  margin-bottom: 32px;
+  border: 1px solid #e5e3d6;
+  border-radius: 10px;
+  overflow: hidden;      /* clips the picture's corners to the rounded border */
+}
+
+.work-item img {
+  display: block;
+  width: 100%;           /* fills the card's width; height adjusts to keep the shape */
+  height: auto;
+}
+
+.work-item figcaption {
+  padding: 14px 18px;
+  color: var(--muted);
+}
+
+.work-item figcaption strong {
+  display: block;
+  color: var(--text);
+}
+
 /* ---------- Equipment groups ----------
    CSS Grid makes columns. "auto-fit" fits as many 340px columns as there's room for. */
 .tag-groups {

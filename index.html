@@ -25,6 +25,7 @@
         <!-- href="#about" jumps to the element with id="about" further down the page -->
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
         <a href="#equipment">Equipment</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
@@ -151,8 +152,32 @@
     </div>
   </section>
 
+  <!-- WORK: examples of your work. Copy a whole <figure> block to add another picture. -->
+  <section id="work">
+    <div class="container">
+      <h2>Recent work</h2>
+
+      <!-- <figure> groups an image with its caption (<figcaption>) -->
+      <figure class="work-item">
+        <img src="images/surface-comparison.jpg" alt="3D view of a mine pit with two survey surfaces overlaid in green and yellow">
+        <figcaption>
+          <strong>Surface comparison</strong>
+          Two surveyed surfaces of a pit overlaid in 3D, used to work out changes and volumes.
+        </figcaption>
+      </figure>
+
+      <figure class="work-item">
+        <img src="images/uav-surface.jpg" alt="Plan view of a surface created from UAV scan data along a mining strip">
+        <figcaption>
+          <strong>Surface from UAV scan data</strong>
+          A surface built from drone scan data, covering a long mining strip in plan view.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- EQUIPMENT: grouped lists. Each <li> becomes a little "tag" thanks to the CSS -->
-  <section id="equipment">
+  <section id="equipment" class="alt">
     <div class="container">
       <h2>Equipment &amp; software</h2>
 
@@ -201,7 +226,7 @@
   </section>
 
   <!-- EDUCATION -->
-  <section id="education" class="alt">
+  <section id="education">
     <div class="container">
       <h2>Education &amp; licences</h2>
       <ul class="edu">
@@ -230,7 +255,7 @@
   </section>
 
   <!-- CONTACT: placeholders for now. Swap the xxxx's for real details when you're ready. -->
-  <section id="contact">
+  <section id="contact" class="alt">
     <div class="container">
       <h2>Contact</h2>
       <p>Interested in working together? Get in touch.</p>
